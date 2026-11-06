@@ -1,4 +1,4 @@
-// CanopyDeviceInfoModule.mm — the iOS host module behind Native.DeviceInfo (module "DeviceInfo").
+// CanopyDeviceInfoModule.mm — the iOS module behind canopy/device-info (module "DeviceInfo").
 //
 // iOS analog of android/.../modules/DeviceInfoModule.java. Adopts the §4.1 CanopyModule protocol;
 // the §4.2 CanopyNativeModuleBridge wraps it into a canopy::NativeModule and registers it, so
